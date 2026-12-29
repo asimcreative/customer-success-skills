@@ -1,0 +1,84 @@
+{
+  "name": "customer-success-skills",
+  "title": "Customer Success Skills",
+  "headline": "customer success managers: onboarding plans, health scores, QBRs, renewals, churn analysis and NRR",
+  "description": "Customer success agent skills: onboarding, health scores, churn, NRR",
+  "intro": "Customer Success Skills is a free, open-source collection of 17 agent skills for customer success managers (CSMs): customer onboarding plans, success plans, customer health scores, QBRs, renewal reviews, churn analysis, churn interviews, NRR and GRR calculations and upsell conversations. Each skill is a SKILL.md file that teaches an AI agent what to ask first, the order of work, the traps and the checks for one real customer success task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For customer success managers, account managers, onboarding specialists, founders who handle their own customers, and CS leaders who design the team's playbooks. You get skills that turn a sales handoff into a plan, measure value in the customer's own numbers, build a health score you can test against real churn, prepare renewals months ahead, learn honestly from lost customers and raise expansion only when the account is ready. The agent drafts and analyses; it asks before it sends a message, changes a record or offers terms to a customer.",
+  "accent": "#0f4c5c",
+  "category": "productivity",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "customer-success",
+    "customer-success-manager",
+    "customer-onboarding",
+    "customer-retention",
+    "churn",
+    "churn-analysis",
+    "health-score",
+    "net-revenue-retention",
+    "saas-metrics",
+    "qbr",
+    "account-management",
+    "renewals",
+    "nps",
+    "customer-experience",
+    "saas"
+  ],
+  "tryFirst": [
+    {
+      "problem": "A new customer just signed. What goes in the onboarding plan and who does what?",
+      "skill": "onboarding-plan-builder"
+    },
+    {
+      "problem": "Our health score said green and the customer cancelled anyway.",
+      "skill": "health-score-design"
+    },
+    {
+      "problem": "A big customer just told me they might not renew. What do I do this week?",
+      "skill": "at-risk-account-save-plan"
+    },
+    {
+      "problem": "I have a QBR next week and the sponsor keeps skipping them.",
+      "skill": "business-review-prep"
+    },
+    {
+      "problem": "Everyone says customers leave because of price. I don't believe it.",
+      "skill": "churn-reason-analysis"
+    },
+    {
+      "problem": "Finance and CS give different churn numbers. How do I calculate NRR and GRR properly?",
+      "skill": "retention-metrics-calculator"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is a customer health score and how do you build one?",
+      "a": "A customer health score combines signals such as product use, outcomes reached, relationships, support issues and payment history into one rating that predicts whether an account will renew, shrink or grow. Build it from signals you can measure, then test it on past renewals: red accounts should have churned clearly more than green ones, or the score needs work."
+    },
+    {
+      "q": "How do you calculate net revenue retention (NRR)?",
+      "a": "NRR = (starting recurring revenue + expansion - churned revenue - contraction) / starting recurring revenue, using only customers who were there at the start of the period. Gross revenue retention (GRR) is the same without expansion, so GRR can never exceed 100% while NRR can. New customers are left out of both."
+    },
+    {
+      "q": "How do you reduce customer churn?",
+      "a": "Find the real causes first by coding cancellation reasons from notes and interviews, not the dropdown, and weighting them by revenue. Most controllable churn traces back to customers who never reached first value, value the buyer never saw, or a single champion who left, so the fixes are a sharper onboarding plan, regular value reviews and contact with more people in each account."
+    },
+    {
+      "q": "What should a QBR cover in customer success?",
+      "a": "A quarterly business review should cover the customer's goals, results against them in their own numbers, what helped and what did not, goals for the next period, a plan with owners, and the decisions you need from them. Usage charts belong only where they explain a result."
+    },
+    {
+      "q": "How many accounts should a customer success manager handle?",
+      "a": "There is no single right number, because it depends on account size, complexity and what each tier is promised. Estimate the hours each tier needs per account per year, multiply by the number of accounts and compare with the hours your CSMs really have for customer work."
+    },
+    {
+      "q": "What questions should you ask in a churn interview?",
+      "a": "Walk through the decision in time order: what they hoped for when buying, what worked, when they first had doubts and what happened then, what alternatives they looked at, who decided, and what one change would have made them stay. Do not defend the product or pitch during the call."
+    }
+  ]
+}

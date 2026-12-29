@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer Health Score Design and Testing: free agent skill | Customer Success Skills</title>
+<meta name="description" content="Designs or audits a customer health score, choosing signals that really come before churn or growth, setting weights and thresholds from the team's own...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/customer-success-skills/skill/health-score-design/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Customer Success Skills">
+<meta property="og:title" content="Customer Health Score Design and Testing: free agent skill | Customer Success Skills">
+<meta property="og:description" content="Designs or audits a customer health score, choosing signals that really come before churn or growth, setting weights and thresholds from the team's own history, and testing whether red accounts churn...">
+<meta property="og:url" content="https://asimcreative.github.io/customer-success-skills/skill/health-score-design/">
+<meta property="og:image" content="https://asimcreative.github.io/customer-success-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Customer Success Skills: 17 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/customer-success-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f4c5c'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/customer-success-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Customer Health Score Design and Testing","name":"Customer Health Score Design and Testing","description":"Designs or audits a customer health score, choosing signals that really come before churn or growth, setting weights and thresholds from the team's own history, and testing whether red accounts churn more than green ones. Use when someone asks \"how to build a customer health score\", \"health score formula\", \"which metrics predict churn\", \"our health score is always green\", \"red yellow green account scoring\", \"customer health score template\", \"churn prediction signals\", \"health score metrics\", or wants to rebuild a score nobody trusts.","url":"https://asimcreative.github.io/customer-success-skills/skill/health-score-design/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"health score design, customer-success, customer-success-manager, customer-onboarding, customer-retention, churn","isPartOf":{"@type":"CreativeWork","name":"Customer Success Skills","url":"https://asimcreative.github.io/customer-success-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/customer-success-skills/skill/health-score-design/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Customer Success Skills","item":"https://asimcreative.github.io/customer-success-skills/"},{"@type":"ListItem","position":2,"name":"Customer Health Score Design and Testing","item":"https://asimcreative.github.io/customer-success-skills/skill/health-score-design/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Customer Success Skills</a> / Customer Health Score Design and Testing</nav>
+<h1>Customer Health Score Design and Testing</h1>
+<p>Designs or audits a customer health score, choosing signals that really come before churn or growth, setting weights and thresholds from the team's own history, and testing whether red accounts churn more than green ones. Use when someone asks &quot;how to build a customer health score&quot;, &quot;health score formula&quot;, &quot;which metrics predict churn&quot;, &quot;our health score is always green&quot;, &quot;red yellow green account scoring&quot;, &quot;customer health score template&quot;, &quot;churn prediction signals&quot;, &quot;health score metrics&quot;, or wants to rebuild a score nobody trusts.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/customer-success-skills/blob/main/skills/health-score-design/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 17 skills</a></div>
+</div></header>
+<main class="wrap">
+<div class="layout">
+<article class="skill">
+<p>A health score is a forecast: it claims that accounts marked red are more likely to leave or shrink than accounts marked green. Most scores are never tested against that claim, so they drift into a colour that reflects how the CSM feels. This skill builds a score from signals the user can measure and then checks it against what really happened to past accounts.</p>
+<h2 id="decide-what-the-score-predicts">Decide what the score predicts</h2>
+<p>Ask the user to pick one target, because a score that tries to predict everything predicts nothing.</p>
+<ul><li>Logo churn at renewal (the customer leaves).</li><li>Gross revenue loss (churn plus downgrades).</li><li>Expansion (the customer buys more).</li></ul>
+<p>Most teams start with churn or downgrade at renewal. Write down the prediction window too: &quot;risk of not renewing at the next renewal date&quot; or &quot;risk of downgrade within 90 days&quot;.</p>
+<h2 id="candidate-signals">Candidate signals</h2>
+<p>List what the user can actually pull, per account, with dates. Group them so one kind of signal does not dominate.</p>
+<pre><code class="language-text">Group             Example signals                                  Source to confirm
+Product use       active users / licensed seats, key feature used,  product analytics
+                  logins trend over last 8 weeks
+Outcomes          success plan checkpoint met or missed             success plan
+Relationship      champion still in role, exec sponsor met in 6 mo, CRM, CSM notes
+                  number of engaged contacts
+Support           open high-priority tickets, ticket trend,         help desk
+                  reopened tickets
+Commercial        overdue invoices, discount at risk, budget cut    billing, CSM notes
+                  mentioned
+Sentiment         survey score, tone in last business review        survey tool, notes</code></pre>
+<p>Prefer trends to snapshots. Usage falling from 80 active users to 40 says more than a single reading of 40.</p>
+<p>Be careful with signals the CSM enters by hand. They are useful but biased; keep them to one part of the score and say so.</p>
+<h2 id="test-signals-against-history">Test signals against history</h2>
+<p>Before setting weights, check which signals separated renewed accounts from churned ones in the past. Ask the user for a list of accounts that reached a renewal date in a past period, with the outcome and the signal values from a few months before renewal.</p>
+<p>For each signal, compare the churn rate in accounts where the signal was bad versus good:</p>
+<pre><code class="language-text">Signal: active seat share below half, measured 90 days before renewal
+                         Accounts   Churned   Churn rate
+Signal bad                   40        12        30%
+Signal good                 160        16        10%</code></pre>
+<p>These numbers are hypothetical: 12 / 40 = 30% and 16 / 160 = 10%. Use the signal values as they were at that point in time, not today's. A churned account's usage today is zero, so reading current values makes every usage signal look perfect. A signal is worth keeping when the bad group churns clearly more than the good group, and the group is big enough to trust. With only a handful of churned accounts, treat every finding as a hint, not a rule, and tell the user that.</p>
+<p>Two more checks keep the history honest. First, compare within segments: small accounts may both use less and churn more, so a usage signal can look strong across the whole book and add nothing inside a segment. Second, set aside losses the score could never predict, such as a customer acquired by a company with its own tool, and count them separately, or they blur every signal.</p>
+<p>Watch for signals that are really the outcome in disguise, such as &quot;customer asked for cancellation terms&quot;. They predict perfectly but arrive too late to act on. Keep them as alerts, outside the score.</p>
+<h2 id="build-the-score">Build the score</h2>
+<p>Keep it simple enough that a CSM can explain any account's score in one sentence.</p>
+<ol><li>Turn each signal into points: for example 0 (bad), 1 (watch), 2 (good), with thresholds taken from the history check.</li><li>Weight groups by how well they separated outcomes. If the history is thin, start with equal weights and say so.</li><li>Sum to a score, then map to colours with cut-offs the team agrees. Aim for red to be a minority of accounts. If half the book is red, the colour has stopped meaning anything.</li><li>Add overrides for known events: champion left, acquisition, the customer's own layoffs. An override should name who set it and expire on a date.</li></ol>
+<p>Show the formula in plain words next to every score: &quot;Red because seat use fell below half and the champion left in March.&quot;</p>
+<h2 id="check-the-score-keeps-working">Check the score keeps working</h2>
+<ul><li>Each quarter, compare predicted colour with outcomes for accounts that reached renewal. Red should churn clearly more than green. If it does not, the score needs work.</li><li>Track how often red accounts were acted on. A score nobody acts on is decoration.</li><li>Watch for segments where the score fails, such as very small accounts with little usage data. Use a different, simpler rule for them rather than forcing one model.</li><li>Record every change to the formula with the date, so trends across the change are not misread.</li></ul>
+<h2 id="traps">Traps</h2>
+<ul><li><strong>Everything green.</strong> Thresholds set by guesswork are usually too gentle. Use the history.</li><li><strong>Too many inputs.</strong> Twenty signals hide which ones matter and make the score impossible to explain.</li><li><strong>Usage counts without context.</strong> Logins do not equal value. Prefer the action that delivers the outcome (reports sent, tickets resolved in the tool).</li><li><strong>Score as a target.</strong> If CSMs are judged on keeping accounts green, the hand-entered signals turn green. Judge on retention, not on colour.</li></ul>
+<h2 id="before-changing-anything">Before changing anything</h2>
+<p>The agent can compute signal tables, propose weights and draft the definition. It never edits scores, fields or automations in the user's CRM or customer success platform without the user's explicit OK, and it asks before sharing account data outside the tools the user named.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/customer-success-skills --skill health-score-design</code></pre><p>Or copy the <code>skills/health-score-design</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#decide-what-the-score-predicts">Decide what the score predicts</a></li><li><a href="#candidate-signals">Candidate signals</a></li><li><a href="#test-signals-against-history">Test signals against history</a></li><li><a href="#build-the-score">Build the score</a></li><li><a href="#check-the-score-keeps-working">Check the score keeps working</a></li><li><a href="#traps">Traps</a></li><li><a href="#before-changing-anything">Before changing anything</a></li></ul></div>
+<div class="box"><h2>More Customer Success Skills</h2><ul><li><a href="../account-segmentation-coverage/">Customer Segmentation and CSM Coverage Model</a></li><li><a href="../at-risk-account-save-plan/">At-Risk Account Save Plan to Prevent Churn</a></li><li><a href="../business-review-prep/">QBR and Executive Business Review Prep</a></li><li><a href="../churn-interview-guide/">Churn Interview Guide and Questions</a></li><li><a href="../churn-reason-analysis/">Churn Reason Analysis: Why Customers Cancel</a></li><li><a href="../customer-escalation-management/">Customer Escalation Management Playbook</a></li><li><a href="../customer-feedback-loop/">Close the Loop on NPS and CSAT Feedback</a></li><li><a href="../expansion-conversation-planner/">Upsell and Expansion Conversation Planner</a></li><li><a href="../kickoff-meeting-agenda/">Customer Kickoff Meeting Agenda</a></li><li><a href="../onboarding-plan-builder/">Customer Onboarding Plan Builder</a></li><li><a href="../product-adoption-review/">Product Adoption and Usage Review</a></li><li><a href="../renewal-readiness-review/">Renewal Readiness Review and Forecast</a></li><li><a href="../retention-metrics-calculator/">Retention Metrics Calculator: Churn Rate, GRR and NRR</a></li><li><a href="../sales-to-cs-handoff/">Sales to Customer Success Handoff</a></li><li><a href="../stakeholder-mapping/">Customer Stakeholder Mapping and Multi-Threading</a></li><li><a href="../success-plan-outcomes/">Customer Success Plan with Measurable Outcomes</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

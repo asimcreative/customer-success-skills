@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Churn Reason Analysis: Why Customers Cancel: free agent skill | Customer Success Skills</title>
+<meta name="description" content="Analyses why customers cancel or downgrade across a set of accounts, by cleaning cancellation records, coding reasons into one set of categories, weighting...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/customer-success-skills/skill/churn-reason-analysis/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Customer Success Skills">
+<meta property="og:title" content="Churn Reason Analysis: Why Customers Cancel: free agent skill | Customer Success Skills">
+<meta property="og:description" content="Analyses why customers cancel or downgrade across a set of accounts, by cleaning cancellation records, coding reasons into one set of categories, weighting by revenue, splitting by segment and...">
+<meta property="og:url" content="https://asimcreative.github.io/customer-success-skills/skill/churn-reason-analysis/">
+<meta property="og:image" content="https://asimcreative.github.io/customer-success-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Customer Success Skills: 17 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/customer-success-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f4c5c'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/customer-success-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Churn Reason Analysis: Why Customers Cancel","name":"Churn Reason Analysis: Why Customers Cancel","description":"Analyses why customers cancel or downgrade across a set of accounts, by cleaning cancellation records, coding reasons into one set of categories, weighting by revenue, splitting by segment and tenure, and separating causes the team can change from those it cannot. Use when someone asks \"why are customers churning\", \"churn analysis\", \"categorise cancellation reasons\", \"churn by cohort\", \"churn report for leadership\", \"churn root cause analysis\", \"voluntary vs involuntary churn\", \"reasons for customer churn\", or has a list of lost accounts and reasons and wants patterns.","url":"https://asimcreative.github.io/customer-success-skills/skill/churn-reason-analysis/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"churn reason analysis, customer-success, customer-success-manager, customer-onboarding, customer-retention, churn","isPartOf":{"@type":"CreativeWork","name":"Customer Success Skills","url":"https://asimcreative.github.io/customer-success-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/customer-success-skills/skill/churn-reason-analysis/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Customer Success Skills","item":"https://asimcreative.github.io/customer-success-skills/"},{"@type":"ListItem","position":2,"name":"Churn Reason Analysis: Why Customers Cancel","item":"https://asimcreative.github.io/customer-success-skills/skill/churn-reason-analysis/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Customer Success Skills</a> / Churn Reason Analysis: Why Customers Cancel</nav>
+<h1>Churn Reason Analysis: Why Customers Cancel</h1>
+<p>Analyses why customers cancel or downgrade across a set of accounts, by cleaning cancellation records, coding reasons into one set of categories, weighting by revenue, splitting by segment and tenure, and separating causes the team can change from those it cannot. Use when someone asks &quot;why are customers churning&quot;, &quot;churn analysis&quot;, &quot;categorise cancellation reasons&quot;, &quot;churn by cohort&quot;, &quot;churn report for leadership&quot;, &quot;churn root cause analysis&quot;, &quot;voluntary vs involuntary churn&quot;, &quot;reasons for customer churn&quot;, or has a list of lost accounts and reasons and wants patterns.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/customer-success-skills/blob/main/skills/churn-reason-analysis/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 17 skills</a></div>
+</div></header>
+<main class="wrap">
+<div class="layout">
+<article class="skill">
+<p>Churn reports often show a pie chart of dropdown reasons, with &quot;price&quot; and &quot;other&quot; taking most of it. That tells the team nothing it can act on. This skill turns raw cancellation records into a coded, weighted view of causes, split by the segments that matter, with a short list of fixes worth trying.</p>
+<h2 id="gather-the-records">Gather the records</h2>
+<p>Ask the user for one row per lost or downgraded account in the period, with:</p>
+<ul><li>Account ID, segment (size, industry, region, plan), start date and end date.</li><li>Revenue lost (full churn or the amount of the downgrade) for the same period length, such as annual recurring revenue.</li><li>Reason from the cancellation form or CRM field, and any free-text comment.</li><li>CSM notes, last health score before the decision, and churn interview notes if any.</li><li>Whether the account was ever flagged at risk, and when.</li></ul>
+<p>Also ask for the total accounts and revenue at the start of the period, by segment, so rates can be computed rather than only counts.</p>
+<h2 id="code-the-reasons">Code the reasons</h2>
+<p>Use one fixed set of categories. A workable starting set:</p>
+<pre><code class="language-text">Controllable by the vendor
+  Never reached value        onboarding stalled, outcome never met
+  Value not visible          value existed but buyer did not see it
+  Product gap                missing feature or integration
+  Product quality            bugs, reliability, performance
+  Service                    support or CS experience
+  Price for value            price felt high relative to value received
+
+Partly controllable
+  Champion or sponsor left
+  Competitor chosen
+
+Involuntary (no decision to leave)
+  Payment failed             card expired or declined, never recovered
+
+Not controllable
+  Business closed or acquired
+  Budget cut across the company
+  Need went away (project ended, process changed)</code></pre>
+<p>Read the comment and notes for each row, not just the dropdown. Assign one primary category and at most one contributing category. Write a short evidence note. Keep involuntary churn apart from the rest: it is fixed by billing retries, card update reminders and dunning emails, not by CS work, and mixing it in hides both problems. Where there is too little information, mark &quot;unknown&quot; rather than guessing; a high unknown share is itself a finding about data quality.</p>
+<p>If two people code the same records, compare a sample to check they agree, and settle differences before counting.</p>
+<h2 id="count-by-revenue-and-by-logo">Count by revenue and by logo</h2>
+<p>Report both. Ten small accounts leaving for one reason and one large account leaving for another tell different stories.</p>
+<pre><code class="language-text">Primary cause          Logos   Share   Revenue lost   Share
+Never reached value       14    35%        120,000     30%
+Champion left              6    15%        110,000     27.5%
+Product gap                8    20%         70,000     17.5%
+...</code></pre>
+<p>Numbers above are hypothetical: 40 lost logos and 400,000 of lost revenue in total, so each share is the row divided by that total.</p>
+<h2 id="split-to-find-where-it-happens">Split to find where it happens</h2>
+<p>Churn rarely spreads evenly. Split the coded data by:</p>
+<ul><li><strong>Tenure at churn.</strong> Losses in the first year usually point to sales fit or onboarding. Later losses point to value over time, sponsor change or competition.</li><li><strong>Segment.</strong> Small accounts may churn for different reasons than large ones and need a different model of coverage.</li><li><strong>Acquisition source or sales rep.</strong> Repeated early churn from one channel may mean poor fit at the sale.</li><li><strong>Plan or product.</strong></li><li><strong>Flagged before churn or not.</strong> If many losses were never flagged, the health score or the coverage model missed them.</li></ul>
+<p>For rates, divide by the number of accounts in that segment at the start of the period. A segment with many losses may simply be the biggest one.</p>
+<h2 id="turn-findings-into-action">Turn findings into action</h2>
+<p>For the top two or three controllable causes, write:</p>
+<ul><li>The pattern, with numbers.</li><li>The earliest point it could have been seen (for example, &quot;key feature unused by day 60&quot;).</li><li>One change to try, with an owner and how its effect will be measured.</li></ul>
+<p>Uncontrollable causes still matter. They help forecasting and may suggest product or contract changes (for example, easier downgrade paths so a budget cut leads to a smaller account instead of a lost one).</p>
+<h2 id="traps">Traps</h2>
+<ul><li><strong>Taking the dropdown at face value.</strong> Read the notes. &quot;Price&quot; with a comment about never using the product is &quot;never reached value&quot;.</li><li><strong>Small numbers.</strong> With a dozen churned accounts, one large account moves every share. Say how many records each figure rests on.</li><li><strong>Survivor-only views.</strong> Comparing churned accounts with nothing tells you little. Where possible, compare the same signals in retained accounts.</li><li><strong>Blame.</strong> The aim is to fix systems, not to grade individual CSMs. Keep names of CSMs out of the leadership summary unless the user asks.</li></ul>
+<h2 id="ask-before-acting">Ask before acting</h2>
+<p>The agent cleans, codes and summarises data the user provides. It asks before writing back to the CRM, changing reason fields or sharing the report beyond the people the user names.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/customer-success-skills --skill churn-reason-analysis</code></pre><p>Or copy the <code>skills/churn-reason-analysis</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#gather-the-records">Gather the records</a></li><li><a href="#code-the-reasons">Code the reasons</a></li><li><a href="#count-by-revenue-and-by-logo">Count by revenue and by logo</a></li><li><a href="#split-to-find-where-it-happens">Split to find where it happens</a></li><li><a href="#turn-findings-into-action">Turn findings into action</a></li><li><a href="#traps">Traps</a></li><li><a href="#ask-before-acting">Ask before acting</a></li></ul></div>
+<div class="box"><h2>More Customer Success Skills</h2><ul><li><a href="../account-segmentation-coverage/">Customer Segmentation and CSM Coverage Model</a></li><li><a href="../at-risk-account-save-plan/">At-Risk Account Save Plan to Prevent Churn</a></li><li><a href="../business-review-prep/">QBR and Executive Business Review Prep</a></li><li><a href="../churn-interview-guide/">Churn Interview Guide and Questions</a></li><li><a href="../customer-escalation-management/">Customer Escalation Management Playbook</a></li><li><a href="../customer-feedback-loop/">Close the Loop on NPS and CSAT Feedback</a></li><li><a href="../expansion-conversation-planner/">Upsell and Expansion Conversation Planner</a></li><li><a href="../health-score-design/">Customer Health Score Design and Testing</a></li><li><a href="../kickoff-meeting-agenda/">Customer Kickoff Meeting Agenda</a></li><li><a href="../onboarding-plan-builder/">Customer Onboarding Plan Builder</a></li><li><a href="../product-adoption-review/">Product Adoption and Usage Review</a></li><li><a href="../renewal-readiness-review/">Renewal Readiness Review and Forecast</a></li><li><a href="../retention-metrics-calculator/">Retention Metrics Calculator: Churn Rate, GRR and NRR</a></li><li><a href="../sales-to-cs-handoff/">Sales to Customer Success Handoff</a></li><li><a href="../stakeholder-mapping/">Customer Stakeholder Mapping and Multi-Threading</a></li><li><a href="../success-plan-outcomes/">Customer Success Plan with Measurable Outcomes</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

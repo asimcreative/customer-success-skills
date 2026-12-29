@@ -1,0 +1,22 @@
+{
+  "name": "customer-success-skills",
+  "version": "1.0.0",
+  "description": "Customer success managers: onboarding plans, health scores, QBRs, renewals, churn analysis and NRR. 17 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/customer-success-skills/",
+  "repository": "https://github.com/asimcreative/customer-success-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "customer-success",
+    "customer-success-manager",
+    "customer-onboarding"
+  ]
+}

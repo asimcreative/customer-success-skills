@@ -1,0 +1,16 @@
+{
+  "name": "customer-success-skills",
+  "description": "Customer success managers: onboarding plans, health scores, QBRs, renewals, churn analysis and NRR. 17 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "customer-success-skills",
+      "source": "./",
+      "description": "Customer success managers: onboarding plans, health scores, QBRs, renewals, churn analysis and NRR. 17 skills.",
+      "category": "productivity"
+    }
+  ]
+}
